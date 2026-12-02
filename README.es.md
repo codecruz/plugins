@@ -16,7 +16,7 @@ Después instala los que quieras y abre una sesión nueva, o ejecuta
 | Plugin | Qué hace | Instalación |
 | --- | --- | --- |
 | [langstats](https://github.com/codecruz/langstats) ([web](https://codecruz.github.io/langstats/)) | Registra los lenguajes en los que trabaja Claude y los publica en el README de tu perfil de GitHub. | `/plugin install langstats@codecruz` |
-| [annotate](https://github.com/codecruz/annotate) ([web](https://codecruz.github.io/annotate/)) | Anota en el navegador la web que tienes en local y deja que Claude aplique las notas. | `/plugin install annotate@codecruz` |
+| [annotate](https://github.com/codecruz/annotate) ([web](https://codecruz.github.io/annotate/)) | Anota en el navegador la web que tienes en local y deja que Claude aplique las notas. También revisa el contraste y la paleta. | `/plugin install annotate@codecruz` |
 
 ## Licencia
 
