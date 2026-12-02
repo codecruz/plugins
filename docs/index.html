@@ -3,25 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>codecruz plugins for Claude Code</title>
-<meta name="description" content="One marketplace for the Claude Code plugins by codecruz. Add it once, then install the ones you want.">
-<meta property="og:title" content="codecruz plugins for Claude Code">
-<meta property="og:description" content="One marketplace for the Claude Code plugins by codecruz. Add it once, then install the ones you want.">
+<title>codecruz plugins for Claude Code and Codex</title>
+<meta name="description" content="Install plugins by codecruz for Claude Code and Codex.">
+<meta property="og:title" content="codecruz plugins for Claude Code and Codex">
+<meta property="og:description" content="Install plugins by codecruz for Claude Code and Codex.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://codecruz.github.io/claude-plugins/">
+<meta property="og:url" content="https://codecruz.github.io/plugins/">
 <meta property="og:site_name" content="codecruz plugins">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="es_ES">
-<meta property="og:image" content="https://codecruz.github.io/claude-plugins/assets/og-image.png">
+<meta property="og:image" content="https://codecruz.github.io/plugins/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="codecruz plugins: one marketplace for Claude Code">
+<meta property="og:image:alt" content="codecruz plugins for Claude Code and Codex">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://codecruz.github.io/claude-plugins/assets/og-image.png">
+<meta name="twitter:image" content="https://codecruz.github.io/plugins/assets/og-image.png">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#f5f2ea" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0d0d0c" media="(prefers-color-scheme: dark)">
-<link rel="canonical" href="https://codecruz.github.io/claude-plugins/">
+<link rel="canonical" href="https://codecruz.github.io/plugins/">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <script>
   // Before first paint, so a saved theme does not flash the system one.
@@ -141,7 +141,7 @@
     <nav>
       <a class="hide-sm" href="#install" data-i18n="nav_install">Install</a>
       <a class="hide-sm" href="#plugins" data-i18n="nav_plugins">Plugins</a>
-      <a href="https://github.com/codecruz/claude-plugins">GitHub</a>
+      <a href="https://github.com/codecruz/plugins">GitHub</a>
       <button class="switch" id="lang-switch" type="button" aria-label="Español">ES</button>
       <button class="switch" id="theme-switch" type="button"></button>
     </nav>
@@ -149,8 +149,8 @@
 
   <main id="main">
   <div class="hero">
-    <h1 data-i18n="hero_title">Plugins for Claude Code, <mark>one marketplace</mark></h1>
-    <p data-i18n="hero_text">Small plugins, each for one job. Add this marketplace to Claude Code once, then install the ones you want. Each plugin lives in its own repository, with its own website.</p>
+    <h1 data-i18n="hero_title">Plugins for <mark>Claude Code and Codex</mark></h1>
+    <p data-i18n="hero_text">Add the codecruz marketplace to your coding agent, then install the plugins you want.</p>
   </div>
 
   <section id="install" aria-labelledby="install-title">
@@ -158,13 +158,17 @@
     <ol class="steps">
       <li>
         <p data-i18n="s1">Add the marketplace. In Claude Code:</p>
-        <div class="cmd"><pre>/plugin marketplace add codecruz/claude-plugins</pre><button class="copy" type="button" data-i18n="copy">Copy</button></div>
+        <div class="cmd"><pre>/plugin marketplace add codecruz/plugins</pre><button class="copy" type="button" data-i18n="copy">Copy</button></div>
+      </li>
+      <li>
+        <p data-i18n="codex_install">Add the marketplace in a terminal for Codex:</p>
+        <div class="cmd"><pre>codex plugin marketplace add codecruz/plugins</pre><button class="copy" type="button" data-i18n="copy">Copy</button></div>
       </li>
       <li>
         <p data-i18n="s2">Install the plugins you want, with the command on each card below.</p>
       </li>
       <li>
-        <p data-i18n="s3">Start a new session, or run <code>/reload-plugins</code>.</p>
+        <p data-i18n="s3">Start a new session. In Claude Code, you can also run <code>/reload-plugins</code>.</p>
         <p class="note" data-i18n="s3_note">To get new versions later: <code>/plugin marketplace update codecruz</code>.</p>
       </li>
     </ol>
@@ -175,14 +179,14 @@
     <div class="plugins" id="list" aria-live="polite">
       <p class="status" data-i18n="loading">Loading the plugins…</p>
     </div>
-    <noscript><p>See the list in the <a href="https://github.com/codecruz/claude-plugins#readme">README</a>.</p></noscript>
+    <noscript><p>See the list in the <a href="https://github.com/codecruz/plugins#readme">README</a>.</p></noscript>
   </section>
   </main>
 </div>
 
 <footer>
   <div class="wrap">
-    <span data-i18n="footer_license">MIT license · Made for Claude Code</span>
+    <span data-i18n="footer_license">MIT license</span>
     <span><a href="https://github.com/codecruz">github.com/codecruz</a></span>
   </div>
 </footer>
@@ -193,8 +197,8 @@
   // .claude-plugin/marketplace.json next to this page. Only the Spanish
   // descriptions live here; a plugin without one shows its English text.
   var ES_DESCRIPTIONS = {
-    langstats: "Estadísticas de los lenguajes en los que trabaja Claude Code, publicadas en el README de tu perfil de GitHub.",
-    annotate: "Anota en el navegador la web que tienes en local y deja que Claude haga los cambios. También revisa el contraste y la paleta."
+    langstats: "Registra los lenguajes que usas y publica las estadísticas en el README de tu perfil de GitHub.",
+    annotate: "Anota en el navegador tu web local y pide a Claude Code o Codex que aplique los cambios. También revisa el contraste y la paleta."
   };
   var ES_CATEGORIES = { productivity: "productividad", development: "desarrollo", testing: "pruebas", design: "diseño" };
 
@@ -202,32 +206,33 @@
     skip: "Saltar al contenido",
     nav_install: "Instalar",
     nav_plugins: "Plugins",
-    hero_title: "Plugins para Claude Code, <mark>un solo marketplace</mark>",
-    hero_text: "Plugins pequeños, cada uno para una tarea. Añade este marketplace a Claude Code una vez e instala los que quieras. Cada plugin vive en su propio repositorio, con su propia web.",
+    hero_title: "Plugins para <mark>Claude Code y Codex</mark>",
+    hero_text: "Añade el catálogo de codecruz a tu agente e instala los plugins que quieras.",
     install_title: "Empieza",
     s1: "Añade el marketplace. En Claude Code:",
+    codex_install: "Añade el catálogo para Codex desde una terminal:",
     s2: "Instala los plugins que quieras, con el comando de cada tarjeta de abajo.",
-    s3: "Abre una sesión nueva o ejecuta <code>/reload-plugins</code>.",
+    s3: "Abre una sesión nueva. En Claude Code también puedes ejecutar <code>/reload-plugins</code>.",
     s3_note: "Para recibir versiones nuevas más adelante: <code>/plugin marketplace update codecruz</code>.",
     plugins_title: "Los plugins",
     loading: "Cargando los plugins…",
-    failed: "No se ha podido cargar la lista. Está en el <a href=\"https://github.com/codecruz/claude-plugins/blob/main/README.es.md\">README</a>.",
+    failed: "No se ha podido cargar la lista. Está en el <a href=\"https://github.com/codecruz/plugins/blob/main/README.es.md\">README</a>.",
     copy: "Copiar",
     copied: "Copiado",
     website: "Web",
-    footer_license: "Licencia MIT · Hecho para Claude Code"
+    footer_license: "Licencia MIT"
   };
   var EN = {};
   Array.prototype.forEach.call(document.querySelectorAll("[data-i18n]"), function (el) {
     EN[el.dataset.i18n] = el.innerHTML;
   });
-  EN.failed = "The list could not be loaded. It is in the <a href=\"https://github.com/codecruz/claude-plugins#readme\">README</a>.";
+  EN.failed = "The list could not be loaded. It is in the <a href=\"https://github.com/codecruz/plugins#readme\">README</a>.";
   EN.copied = "Copied";
   EN.website = "Website";
   function lang() { return document.documentElement.lang === "es" ? "es" : "en"; }
   function t(key) { return (lang() === "es" ? ES : EN)[key]; }
 
-  var plugins = null, failed = false;
+  var plugins = null, codexPlugins = [], failed = false;
   var list = document.getElementById("list");
   function h(tag, attrs, children) {
     var el = document.createElement(tag);
@@ -252,13 +257,21 @@
         h("div", { "class": "plugin-head" }, [h("h3", { id: "p-" + p.name, text: p.name })].concat(category ? [h("span", { "class": "chip", text: category })] : [])),
         h("p", { text: (es && ES_DESCRIPTIONS[p.name]) || p.description || "" }),
         command("/plugin install " + p.name + "@codecruz"),
+        ...(codexPlugins.indexOf(p.name) === -1 ? [] : [command("codex plugin add " + p.name + "@codecruz")]),
         h("div", { "class": "links" }, links)
       ]));
     });
   }
-  fetch("marketplace.json", { cache: "no-cache" })
-    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(function (data) { plugins = data.plugins || []; renderList(); })
+  function readCatalog(file) {
+    return fetch(file, { cache: "no-cache" })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });
+  }
+  Promise.all([readCatalog("marketplace.json"), readCatalog("codex-marketplace.json").catch(function () { return {}; })])
+    .then(function (catalogs) {
+      plugins = catalogs[0].plugins || [];
+      codexPlugins = (catalogs[1].plugins || []).map(function (p) { return p.name; });
+      renderList();
+    })
     .catch(function () { failed = true; renderList(); });
 
   // Copy buttons, the static one and those on the cards.

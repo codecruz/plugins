@@ -6,7 +6,7 @@ name: Pages
 on:
   push:
     branches: [main]
-    paths: ["docs/**", ".claude-plugin/marketplace.json", ".github/workflows/pages.yml"]
+    paths: ["docs/**", ".claude-plugin/marketplace.json", ".agents/plugins/marketplace.json", ".github/workflows/pages.yml"]
   workflow_dispatch:
 
 permissions:
@@ -26,7 +26,9 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v5
-      - run: cp .claude-plugin/marketplace.json docs/marketplace.json
+      - run: |
+          cp .claude-plugin/marketplace.json docs/marketplace.json
+          cp .agents/plugins/marketplace.json docs/codex-marketplace.json
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

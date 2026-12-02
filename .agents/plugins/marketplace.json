@@ -1,0 +1,32 @@
+{
+  "name": "codecruz",
+  "interface": {
+    "displayName": "codecruz"
+  },
+  "plugins": [
+    {
+      "name": "langstats",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/codecruz/langstats.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "annotate",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/codecruz/annotate.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
