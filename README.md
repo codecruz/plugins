@@ -1,6 +1,6 @@
 # codecruz plugins for Claude Code
 
-[Español](README.es.md)
+[Website](https://codecruz.github.io/claude-plugins/) · [Español](README.es.md)
 
 One marketplace for the Claude Code plugins published by
 [codecruz](https://github.com/codecruz). Each plugin lives in its own

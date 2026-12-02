@@ -12,13 +12,17 @@
       "name": "langstats",
       "source": { "source": "url", "url": "https://github.com/codecruz/langstats.git" },
       "description": "Language stats for Claude Code, published to your GitHub profile README.",
-      "category": "productivity"
+      "category": "productivity",
+      "homepage": "https://codecruz.github.io/langstats/",
+      "repository": "https://github.com/codecruz/langstats"
     },
     {
       "name": "annotate",
       "source": { "source": "url", "url": "https://github.com/codecruz/annotate.git" },
       "description": "Annotate your locally running site in the browser and let Claude carry out the notes. Checks contrast and the palette too.",
-      "category": "productivity"
+      "category": "productivity",
+      "homepage": "https://codecruz.github.io/annotate/",
+      "repository": "https://github.com/codecruz/annotate"
     }
   ]
 }
