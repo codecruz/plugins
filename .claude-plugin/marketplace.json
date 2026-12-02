@@ -17,7 +17,7 @@
     {
       "name": "annotate",
       "source": { "source": "url", "url": "https://github.com/codecruz/annotate.git" },
-      "description": "Annotate your locally running site in the browser and let Claude carry out the notes.",
+      "description": "Annotate your locally running site in the browser and let Claude carry out the notes. Checks contrast and the palette too.",
       "category": "productivity"
     }
   ]

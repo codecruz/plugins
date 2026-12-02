@@ -16,7 +16,7 @@ Then install the ones you want and start a new session, or run
 | Plugin | What it does | Install |
 | --- | --- | --- |
 | [langstats](https://github.com/codecruz/langstats) ([website](https://codecruz.github.io/langstats/)) | Tracks the languages Claude works in and publishes them to your GitHub profile README. | `/plugin install langstats@codecruz` |
-| [annotate](https://github.com/codecruz/annotate) ([website](https://codecruz.github.io/annotate/)) | Annotate your locally running site in the browser and let Claude carry out the notes. | `/plugin install annotate@codecruz` |
+| [annotate](https://github.com/codecruz/annotate) ([website](https://codecruz.github.io/annotate/)) | Annotate your locally running site in the browser and let Claude carry out the notes. Checks contrast and the palette too. | `/plugin install annotate@codecruz` |
 
 ## License
 
